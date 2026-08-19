@@ -1,0 +1,5 @@
+{
+  "platformToken": "粘贴 localStorage 的 userToken 值（JSON.parse(localStorage.getItem('userToken')).value）",
+  "apiKey": "可选：DeepSeek 开放平台 API Key，仅作余额备选",
+  "allowedOrigins": ["http://127.0.0.1:3080", "http://localhost:3080"]
+}

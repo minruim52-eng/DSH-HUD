@@ -1,0 +1,3 @@
+# 发布脚本不入库；本机真实配置（含令牌）严禁入库
+publish.cmd
+bridge/config.json
